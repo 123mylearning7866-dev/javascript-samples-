@@ -7,3 +7,13 @@ p{
     font-size: 25px;
     color: blue;
 }
+table{
+border-radius: 10px;
+}
+thead{
+    background-color: red;
+    color: white;
+}
+tbody{
+    color: blue;
+}
